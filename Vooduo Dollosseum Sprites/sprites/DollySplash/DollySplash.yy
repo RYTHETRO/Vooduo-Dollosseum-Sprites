@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"DollySplash",
   "bboxMode":0,
-  "bbox_bottom":1452,
+  "bbox_bottom":1700,
   "bbox_left":0,
-  "bbox_right":1016,
+  "bbox_right":1164,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f5650a9a-24a3-4143-9f54-b6ebde6a3ad0","name":"f5650a9a-24a3-4143-9f54-b6ebde6a3ad0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5515779f-b8cc-44bb-beb6-201186b30bf1","name":"5515779f-b8cc-44bb-beb6-201186b30bf1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":1453,
+  "height":1701,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d83046f0-748e-4168-9258-a5c509d35107","blendMode":0,"displayName":"default","isLocked":false,"name":"d83046f0-748e-4168-9258-a5c509d35107","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"7dc2243a-da77-44ff-8c5c-6ce9601eba34","blendMode":0,"displayName":"default","isLocked":false,"name":"7dc2243a-da77-44ff-8c5c-6ce9601eba34","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"DollySplash",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f5650a9a-24a3-4143-9f54-b6ebde6a3ad0","path":"sprites/DollySplash/DollySplash.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"afda9b76-6a99-41ea-9e71-764bb842da3d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5515779f-b8cc-44bb-beb6-201186b30bf1","path":"sprites/DollySplash/DollySplash.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"99736cee-7f19-4874-8532-4bd90503d2b8","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":1017,
+  "width":1165,
 }
