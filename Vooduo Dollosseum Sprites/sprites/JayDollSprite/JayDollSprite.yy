@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"34215576-460d-4edb-bec3-3a1430529e71","blendMode":0,"displayName":"default","isLocked":false,"name":"34215576-460d-4edb-bec3-3a1430529e71","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"66507cc8-cf41-489d-88a6-3381251c50cb","blendMode":0,"displayName":"default","isLocked":false,"name":"66507cc8-cf41-489d-88a6-3381251c50cb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"JayDollSprite",
   "nineSlice":null,
