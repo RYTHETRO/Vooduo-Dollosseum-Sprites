@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4ba2dae9-c3e2-46a9-8a21-3b7916363627","blendMode":0,"displayName":"default","isLocked":false,"name":"4ba2dae9-c3e2-46a9-8a21-3b7916363627","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"9f1adc8b-82a5-422f-bd66-c00111652b70","blendMode":0,"displayName":"default","isLocked":false,"name":"9f1adc8b-82a5-422f-bd66-c00111652b70","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sCandoll",
   "nineSlice":null,

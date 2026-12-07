@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"0a75346a-f260-4b43-8a8b-36e7e951a1de","blendMode":0,"displayName":"default","isLocked":false,"name":"0a75346a-f260-4b43-8a8b-36e7e951a1de","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"36a58be4-f3a2-4345-a819-7ad2e588086c","blendMode":0,"displayName":"default","isLocked":false,"name":"36a58be4-f3a2-4345-a819-7ad2e588086c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sCardoll",
   "nineSlice":null,
