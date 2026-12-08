@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"dee4c406-0f4e-4313-8fe9-7cfb97c4d86f","blendMode":0,"displayName":"default","isLocked":false,"name":"dee4c406-0f4e-4313-8fe9-7cfb97c4d86f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"e092cc50-a354-4363-8cf7-95d69aa6245d","blendMode":0,"displayName":"default","isLocked":false,"name":"e092cc50-a354-4363-8cf7-95d69aa6245d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sChainDoll",
   "nineSlice":null,
