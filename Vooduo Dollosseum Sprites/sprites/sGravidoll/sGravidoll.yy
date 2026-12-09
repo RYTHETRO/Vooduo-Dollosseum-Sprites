@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"b6539327-dfae-450d-b9ed-55e99201c000","blendMode":0,"displayName":"default","isLocked":false,"name":"b6539327-dfae-450d-b9ed-55e99201c000","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d57f12c7-4e74-4453-b08c-1157465aa627","blendMode":0,"displayName":"default","isLocked":false,"name":"d57f12c7-4e74-4453-b08c-1157465aa627","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sGravidoll",
   "nineSlice":null,

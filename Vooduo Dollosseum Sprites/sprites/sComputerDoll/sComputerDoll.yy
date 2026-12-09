@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"eaead55d-e9ef-413e-9149-2d518bec8520","blendMode":0,"displayName":"default","isLocked":false,"name":"eaead55d-e9ef-413e-9149-2d518bec8520","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ab09f675-9a52-403f-b823-67a75bc6413c","blendMode":0,"displayName":"default","isLocked":false,"name":"ab09f675-9a52-403f-b823-67a75bc6413c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sComputerDoll",
   "nineSlice":null,
