@@ -257,6 +257,7 @@
     {"id":{"name":"MoonWukongIdle","path":"sprites/MoonWukongIdle/MoonWukongIdle.yy",},},
     {"id":{"name":"MoonWukongSplash","path":"sprites/MoonWukongSplash/MoonWukongSplash.yy",},},
     {"id":{"name":"Names3","path":"sprites/Names3/Names3.yy",},},
+    {"id":{"name":"NametagCharacter","path":"sprites/NametagCharacter/NametagCharacter.yy",},},
     {"id":{"name":"NameTagMonster","path":"sprites/NameTagMonster/NameTagMonster.yy",},},
     {"id":{"name":"NeedleBasic","path":"sprites/NeedleBasic/NeedleBasic.yy",},},
     {"id":{"name":"NeedleBob","path":"sprites/NeedleBob/NeedleBob.yy",},},

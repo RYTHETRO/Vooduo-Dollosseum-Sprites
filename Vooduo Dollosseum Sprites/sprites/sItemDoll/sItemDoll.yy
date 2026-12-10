@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"15b3248d-3b1d-4204-aa14-da0125e41c60","blendMode":0,"displayName":"default","isLocked":false,"name":"15b3248d-3b1d-4204-aa14-da0125e41c60","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b632984d-1ec8-4ec6-bd46-4d65f7f25d5e","blendMode":0,"displayName":"default","isLocked":false,"name":"b632984d-1ec8-4ec6-bd46-4d65f7f25d5e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sItemDoll",
   "nineSlice":null,
