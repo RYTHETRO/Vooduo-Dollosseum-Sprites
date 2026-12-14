@@ -41,8 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"6aae4340-7e85-4d20-bf58-e0ace3c96525","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"6aae4340-7e85-4d20-bf58-e0ace3c96525","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"332eb48f-fa02-42b5-8801-531d45b8fd06","blendMode":0,"displayName":"Layer 2","isLocked":false,"name":"332eb48f-fa02-42b5-8801-531d45b8fd06","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"dfa5cf1b-861e-4b9d-9e16-1141e91abee5","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"dfa5cf1b-861e-4b9d-9e16-1141e91abee5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sLaserDoll",
   "nineSlice":null,

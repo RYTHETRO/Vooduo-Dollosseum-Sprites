@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1d750647-0403-48dc-9409-b770c72e414e","blendMode":0,"displayName":"default","isLocked":false,"name":"1d750647-0403-48dc-9409-b770c72e414e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"64b3349c-8dff-4db3-9105-368329a2596f","blendMode":0,"displayName":"default","isLocked":false,"name":"64b3349c-8dff-4db3-9105-368329a2596f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sSummonDoll",
   "nineSlice":null,

@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d67e73e2-996c-468b-9981-6e5de48cc4eb","blendMode":0,"displayName":"default","isLocked":false,"name":"d67e73e2-996c-468b-9981-6e5de48cc4eb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"96718c29-507e-4168-af28-0408b2e5eb79","blendMode":0,"displayName":"default","isLocked":false,"name":"96718c29-507e-4168-af28-0408b2e5eb79","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sWallDoll",
   "nineSlice":null,

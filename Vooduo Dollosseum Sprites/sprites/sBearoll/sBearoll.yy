@@ -41,7 +41,7 @@
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"d9259021-1fdd-4a34-84ba-462167a65bdc","blendMode":0,"displayName":"default","isLocked":false,"name":"d9259021-1fdd-4a34-84ba-462167a65bdc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"4a66793b-7080-4e2c-b303-0d6d9cb98a89","blendMode":0,"displayName":"default","isLocked":false,"name":"4a66793b-7080-4e2c-b303-0d6d9cb98a89","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sBearoll",
   "nineSlice":null,
