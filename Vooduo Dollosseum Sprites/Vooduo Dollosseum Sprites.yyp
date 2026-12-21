@@ -110,6 +110,7 @@
     {"id":{"name":"DefenseBear_Roll","path":"sprites/DefenseBear_Roll/DefenseBear_Roll.yy",},},
     {"id":{"name":"DefenseBear","path":"sprites/DefenseBear/DefenseBear.yy",},},
     {"id":{"name":"DefenseBearSplash","path":"sprites/DefenseBearSplash/DefenseBearSplash.yy",},},
+    {"id":{"name":"DollyEmote","path":"sprites/DollyEmote/DollyEmote.yy",},},
     {"id":{"name":"DollySplash","path":"sprites/DollySplash/DollySplash.yy",},},
     {"id":{"name":"DragonHitEffect","path":"sprites/DragonHitEffect/DragonHitEffect.yy",},},
     {"id":{"name":"DrakeHit","path":"sprites/DrakeHit/DrakeHit.yy",},},
