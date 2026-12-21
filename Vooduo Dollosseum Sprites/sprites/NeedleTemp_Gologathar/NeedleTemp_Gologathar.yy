@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"NeedleTemp_Gologathar",
   "bboxMode":0,
-  "bbox_bottom":90,
+  "bbox_bottom":89,
   "bbox_left":38,
   "bbox_right":306,
   "bbox_top":27,
@@ -22,6 +22,7 @@
   "height":121,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"07bce503-7431-4b60-a657-279a8e074033","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"07bce503-7431-4b60-a657-279a8e074033","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"aab96cdc-4df8-49f8-8932-1c57cc7e38bf","blendMode":0,"displayName":"default","isLocked":false,"name":"aab96cdc-4df8-49f8-8932-1c57cc7e38bf","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"NeedleTemp_Gologathar",
