@@ -3,7 +3,7 @@
   "%Name":"NeedleTemp_Wolflow",
   "bboxMode":0,
   "bbox_bottom":92,
-  "bbox_left":38,
+  "bbox_left":37,
   "bbox_right":306,
   "bbox_top":26,
   "collisionKind":1,

@@ -48,6 +48,7 @@
     {"id":{"name":"BearyEmote","path":"sprites/BearyEmote/BearyEmote.yy",},},
     {"id":{"name":"BlackBearSplash","path":"sprites/BlackBearSplash/BlackBearSplash.yy",},},
     {"id":{"name":"BlackSmithSplash","path":"sprites/BlackSmithSplash/BlackSmithSplash.yy",},},
+    {"id":{"name":"BloodHitEffect","path":"sprites/BloodHitEffect/BloodHitEffect.yy",},},
     {"id":{"name":"BloodMageSplash","path":"sprites/BloodMageSplash/BloodMageSplash.yy",},},
     {"id":{"name":"BloodMoon_big","path":"sprites/BloodMoon_big/BloodMoon_big.yy",},},
     {"id":{"name":"BloodMoon","path":"sprites/BloodMoon/BloodMoon.yy",},},

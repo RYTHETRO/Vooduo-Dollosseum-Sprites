@@ -3,7 +3,7 @@
   "%Name":"NeedleTemp_Gologathar",
   "bboxMode":0,
   "bbox_bottom":89,
-  "bbox_left":38,
+  "bbox_left":29,
   "bbox_right":306,
   "bbox_top":27,
   "collisionKind":1,
