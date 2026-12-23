@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"CharacterWeapons",
   "bboxMode":0,
-  "bbox_bottom":105,
+  "bbox_bottom":104,
   "bbox_left":8,
   "bbox_right":168,
-  "bbox_top":59,
+  "bbox_top":60,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -13,11 +13,8 @@
   "For3D":false,
   "frames":[
     {"$GMSpriteFrame":"v1","%Name":"368c3dfd-62d6-402e-88c6-327c4045d263","name":"368c3dfd-62d6-402e-88c6-327c4045d263","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7d94204c-384e-4b3d-bb0c-f2c4f644f7e9","name":"7d94204c-384e-4b3d-bb0c-f2c4f644f7e9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"1211a794-7fd8-4b2e-bff0-4fba459bc2db","name":"1211a794-7fd8-4b2e-bff0-4fba459bc2db","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1803e60e-143f-4818-8827-93b629608f96","name":"1803e60e-143f-4818-8827-93b629608f96","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"c5546356-8bd3-4b64-bba4-bf5954bd55ba","name":"c5546356-8bd3-4b64-bba4-bf5954bd55ba","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"3c65c5ad-dbc9-4b62-94f6-d422380defce","name":"3c65c5ad-dbc9-4b62-94f6-d422380defce","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"e789a9d2-d80d-4a3b-ae5f-27da821f7793","name":"e789a9d2-d80d-4a3b-ae5f-27da821f7793","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -54,7 +51,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":6.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -77,20 +74,11 @@
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"368c3dfd-62d6-402e-88c6-327c4045d263","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"2e51b851-d6a3-455c-b69d-5eddf351c234","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7d94204c-384e-4b3d-bb0c-f2c4f644f7e9","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7c4c1f8d-5b9c-49d1-b759-248cad3b9c00","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1211a794-7fd8-4b2e-bff0-4fba459bc2db","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"9036b12d-1683-4f9f-b1d3-e8376a1d00e2","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1803e60e-143f-4818-8827-93b629608f96","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"27eeeddb-b21b-40fe-b8a6-f344d0ced217","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c5546356-8bd3-4b64-bba4-bf5954bd55ba","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"99f08529-4bc1-4f5c-a6ff-db3a330d93d6","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3c65c5ad-dbc9-4b62-94f6-d422380defce","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"9359f8dd-aa3b-4579-8ff5-105cc7ea3d53","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e789a9d2-d80d-4a3b-ae5f-27da821f7793","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"645c9896-6050-41b7-b13a-d7cc5aa55291","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"9036b12d-1683-4f9f-b1d3-e8376a1d00e2","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
