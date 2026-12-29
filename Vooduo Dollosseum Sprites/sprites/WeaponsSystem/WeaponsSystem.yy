@@ -16,6 +16,9 @@
     {"$GMSpriteFrame":"v1","%Name":"24259a5e-2450-4e1c-9805-dad1d58414f3","name":"24259a5e-2450-4e1c-9805-dad1d58414f3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"30245bfd-a1b7-49b5-843a-95b381da0876","name":"30245bfd-a1b7-49b5-843a-95b381da0876","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"4e015d8d-2cba-47d8-b313-a44b0ff93ce5","name":"4e015d8d-2cba-47d8-b313-a44b0ff93ce5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ca0e138b-cce6-4b8d-baa2-6e362ff57bb8","name":"ca0e138b-cce6-4b8d-baa2-6e362ff57bb8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"de382f2a-f5fb-4d15-9427-1b23985acdce","name":"de382f2a-f5fb-4d15-9427-1b23985acdce","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"33f860cc-d77e-4275-8c57-d0d01a692a83","name":"33f860cc-d77e-4275-8c57-d0d01a692a83","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -52,7 +55,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":4.0,
+    "length":7.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -83,6 +86,15 @@
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4e015d8d-2cba-47d8-b313-a44b0ff93ce5","path":"sprites/WeaponsSystem/WeaponsSystem.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"cc16d0e1-76d6-4893-82e8-b6df419444ed","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ca0e138b-cce6-4b8d-baa2-6e362ff57bb8","path":"sprites/WeaponsSystem/WeaponsSystem.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7faaa7e1-ae0c-4c94-bc62-e8457c92880d","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"de382f2a-f5fb-4d15-9427-1b23985acdce","path":"sprites/WeaponsSystem/WeaponsSystem.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"50e4ff44-5b56-4ac8-96b4-9f77d038eb52","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"33f860cc-d77e-4275-8c57-d0d01a692a83","path":"sprites/WeaponsSystem/WeaponsSystem.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"17d1a98b-15b8-4fb8-9b25-bef9d4748e02","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
