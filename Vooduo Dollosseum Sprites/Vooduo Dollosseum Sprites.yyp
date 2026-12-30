@@ -80,6 +80,7 @@
     {"id":{"name":"CharacterIcons","path":"sprites/CharacterIcons/CharacterIcons.yy",},},
     {"id":{"name":"CharacterWeapons","path":"sprites/CharacterWeapons/CharacterWeapons.yy",},},
     {"id":{"name":"CheatsandTreats_Real","path":"sprites/CheatsandTreats_Real/CheatsandTreats_Real.yy",},},
+    {"id":{"name":"ClassTutorial","path":"sprites/ClassTutorial/ClassTutorial.yy",},},
     {"id":{"name":"ClawdiaEmote","path":"sprites/ClawdiaEmote/ClawdiaEmote.yy",},},
     {"id":{"name":"ClawdiaIdle","path":"sprites/ClawdiaIdle/ClawdiaIdle.yy",},},
     {"id":{"name":"ClawdiaSplash","path":"sprites/ClawdiaSplash/ClawdiaSplash.yy",},},
